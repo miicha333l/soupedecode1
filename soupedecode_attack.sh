@@ -3,7 +3,7 @@
 # SOUPECODE CTF - Script d'Attaque Automatisé
 # Auteur: Assistant IA
 # Date: 03/08/2025
-# Cible: 10.10.193.153 (SOUPEDECODE.LOCAL)
+# Cible: <TARGET_IP> (SOUPEDECODE.LOCAL)
 
 # Variables de configuration
 TARGET="${1:-<TARGET_IP>}"
